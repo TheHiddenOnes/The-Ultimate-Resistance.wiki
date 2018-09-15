@@ -15,6 +15,8 @@ See the pages available here:
      - Absolute rules.
      - Soft rules.
 
+![The Hidden Ones.](https://raw.githubusercontent.com/TheHiddenOnes/Media/master/Logo.jpg)
+
 
 
 
